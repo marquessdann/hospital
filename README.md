@@ -31,6 +31,19 @@ mvn spring-boot:run
 - `GET/POST /api/medicos`, `GET/PUT/DELETE /api/medicos/{id}`
 - `GET/POST /api/consultas`, `GET/DELETE /api/consultas/{id}`, `PUT /api/consultas/{id}/status`
 
+## Rodando com Docker
+
+```bash
+docker build -t hospital-api .
+docker run -p 8080:8080 hospital-api
+```
+
+## Testes
+
+```bash
+mvn test
+```
+
 ## CI
 
 O projeto tem um workflow do GitHub Actions que compila e empacota a aplicação a cada push, garantindo que o build está sempre íntegro.
